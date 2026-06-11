@@ -1,0 +1,107 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+<title>Chirag Introduction App</title>  
+<style>  
+body {  
+    margin: 0;  
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+    background: 
+        radial-gradient(circle, rgba(255,255,255,0.2) 1px, transparent 1px) 0 0/20px 20px no-repeat,
+        radial-gradient(circle, rgba(255,255,255,0.2) 1px, transparent 1px) 100% 100%/20px 20px no-repeat;
+        linear-gradient(135deg, 
+            #1e90ff 0%,       /* Deep Blue (top-left) */
+            #6fcf97 25%,      /* Teal/Cyan */
+            #f5f190 50%,      /* Light Yellow (center) */
+            #ff7f50 75%,      /* Orange */
+            #e056fd 100%      /* Purple (bottom-left/right) */
+        );
+    
+    background-size: cover;
+    color: white;  
+    text-align: center;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}  
+  
+.container {  
+    width: 100%;
+}  
+  
+.card {  
+    background: rgba(255, 255, 255, 0.1);  
+    width: 340px;  
+    margin: auto;  
+    padding: 30px;  
+    border-radius: 25px;  
+    backdrop-filter: blur(15px);  
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.25); 
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+}  
+  
+.btn {  
+    color: white;  
+    border: none;  
+    padding: 12px 25px;  
+    border-radius: 50px;  
+    cursor: pointer;  
+    margin-top: 15px;  
+    font-weight: bold;
+    width: 80%;
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.about-btn {
+    background: #ff4757;  
+}
+
+.insta-btn {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+a {
+    text-decoration: none;
+}
+</style>  
+</head>  
+<body>  
+
+<div class="container">  
+    <div class="card">  
+        <div style="font-size: 80px; margin-bottom: 10px;">👦</div>  
+        <h1>Chirag Sharma</h1>  
+        <p id="classText"></p>  
+        <p style="font-style: italic; color: #dfe4ea;">Welcome To My Personal Introduction App</p>  
+        
+        <button class="btn about-btn" onclick="showInfo()">About Me</button>
+        
+        <a href="https://instagram.com/_vishwakarma_189_" target="_blank">
+            <button class="btn insta-btn">Follow on Instagram</button>
+        </a>
+    </div>  
+</div>  
+
+<script>  
+let currentClass = 8;  
+  
+document.getElementById("classText").innerHTML = "Current Class: " + currentClass;  
+  
+function showInfo(){  
+    alert(  
+        "Name: Chirag Sharma\n" +  
+        "Class: " + currentClass + "\n" +  
+        "School: Edelweiss Public School\n" +  
+        "Location: Living in Rudrapur\n\n" +  
+        "Nice to meet you! Thank you for visiting my app."  
+    );  
+}  
+</script>  
+
+</body>  
+</html>
